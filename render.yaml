@@ -2,7 +2,7 @@ services:
   - type: web
     name: voiceintosong-backend
     runtime: docker
-    plan: starter
+    plan: free
     envVars:
       - key: DATABASE_URL
         fromDatabase:
@@ -19,4 +19,4 @@ services:
 
 databases:
   - name: voiceintosong-db
-    plan: starter
+    plan: free
