@@ -19,6 +19,8 @@ const path = require("path");
 const { spawn } = require("child_process");
 
 const app = express();
+app.set('trust proxy', 1);
+app.use(require('./honeypot'));
 const upload = multer({ storage: multer.memoryStorage(), limits: { fileSize: 10 * 1024 * 1024 } });
 
 app.use(cors());
